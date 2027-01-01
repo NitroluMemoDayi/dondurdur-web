@@ -3,6 +3,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/", "has": [{ "type": "host", "value": "formaturn.seydak.com.tr" }], "destination": "/gizlilik#en", "permanent": false },
     { "source": "/", "destination": "/gizlilik", "permanent": false },
     { "source": "/privacy", "destination": "/gizlilik#en", "permanent": false }
   ]
